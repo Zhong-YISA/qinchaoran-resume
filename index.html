@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>秦超然 | 数据分析实习生个人主页</title>
+  <meta name="description" content="秦超然的个人在线简历主页，聚焦数据分析、机器学习、知识图谱与智能医学交叉项目经历。" />
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --ink: #172033;
+      --muted: #627087;
+      --line: #e3e8f0;
+      --primary: #123c69;
+      --primary-2: #0f6f8f;
+      --accent: #2bb3a3;
+      --soft: #eaf6f5;
+      --shadow: 0 18px 45px rgba(18, 60, 105, 0.12);
+      --radius: 22px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(43, 179, 163, 0.18), transparent 34%),
+        radial-gradient(circle at top right, rgba(18, 60, 105, 0.18), transparent 30%),
+        var(--bg);
+      line-height: 1.75;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(16px);
+      background: rgba(246, 248, 251, 0.82);
+      border-bottom: 1px solid rgba(227, 232, 240, 0.7);
+    }
+
+    .nav-inner {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 15px;
+      box-shadow: 0 12px 24px rgba(18, 60, 105, 0.22);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      padding: 74px 0 42px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .hero-card,
+    .profile-card,
+    .section-card {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(227, 232, 240, 0.9);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card {
+      padding: 44px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      right: -90px;
+      bottom: -90px;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: rgba(43, 179, 163, 0.14);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--primary-2);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 6vw, 66px);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+    }
+
+    .headline {
+      margin-top: 16px;
+      font-size: clamp(18px, 2.1vw, 24px);
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .intro {
+      max-width: 780px;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 18px;
+      border-radius: 14px;
+      font-weight: 800;
+      font-size: 14px;
+      border: 1px solid var(--line);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 24px rgba(18, 60, 105, 0.14);
+    }
+
+    .btn-primary {
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--primary-2));
+      border-color: transparent;
+    }
+
+    .btn-light {
+      background: #fff;
+      color: var(--primary);
+    }
+
+    .profile-card {
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 24px;
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 28px;
+      display: grid;
+      place-items: center;
+      color: white;
+      font-size: 22px;
+      font-weight: 900;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      box-shadow: 0 20px 35px rgba(18, 60, 105, 0.22);
+    }
+
+    .profile-card h2 {
+      margin: 18px 0 6px;
+      font-size: 28px;
+      line-height: 1.2;
+    }
+
+    .profile-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 12px;
+      font-size: 14px;
+    }
+
+    .contact-item {
+      display: grid;
+      grid-template-columns: 82px 1fr;
+      gap: 8px;
+      padding: 11px 0;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .contact-item:last-child {
+      border-bottom: 0;
+    }
+
+    .label {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .value {
+      color: var(--ink);
+      font-weight: 700;
+      word-break: break-all;
+    }
+
+    .stats {
+      padding: 14px 0 34px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .stat {
+      padding: 24px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.84);
+      border: 1px solid rgba(227, 232, 240, 0.9);
+    }
+
+    .stat strong {
+      display: block;
+      color: var(--primary);
+      font-size: 30px;
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    section {
+      padding: 34px 0;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: end;
+      justify-content: flex-start;
+      gap: 20px;
+      margin-bottom: 18px;
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-size: clamp(26px, 3vw, 36px);
+      letter-spacing: -0.03em;
+    }
+
+    .section-title p {
+      display: none;
+    }
+
+    .section-card {
+      padding: 30px;
+    }
+
+    .education {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .pill {
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #fff;
+      padding: 7px 11px;
+      color: var(--primary);
+      font-weight: 750;
+      font-size: 13px;
+    }
+
+    .text-muted {
+      color: var(--muted);
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .project {
+      position: relative;
+      padding: 24px;
+      border-radius: 20px;
+      background: #fff;
+      border: 1px solid var(--line);
+      min-height: 320px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .project-number {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: var(--soft);
+      color: var(--primary-2);
+      font-weight: 900;
+    }
+
+    .project h3 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.35;
+    }
+
+    .project p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .project strong {
+      color: var(--primary);
+    }
+
+    .project-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px dashed var(--line);
+      font-size: 13px;
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .skill-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .skill-box {
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: #fff;
+    }
+
+    .skill-box h3 {
+      margin: 0 0 12px;
+      font-size: 19px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      padding: 8px 11px;
+      border-radius: 12px;
+      background: var(--bg);
+      color: var(--primary);
+      font-weight: 750;
+      font-size: 13px;
+      border: 1px solid var(--line);
+    }
+
+    .timeline {
+      display: grid;
+      gap: 16px;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 20px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fff;
+    }
+
+    .timeline-time {
+      color: var(--primary);
+      font-weight: 900;
+    }
+
+    .timeline-content h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+
+    .timeline-content p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .cta {
+      padding: 44px;
+      border-radius: 28px;
+      color: white;
+      background:
+        linear-gradient(135deg, rgba(18, 60, 105, 0.98), rgba(15, 111, 143, 0.94)),
+        radial-gradient(circle at top right, rgba(43, 179, 163, 0.35), transparent 30%);
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .cta h2 {
+      margin: 0;
+      font-size: clamp(26px, 4vw, 40px);
+      letter-spacing: -0.03em;
+    }
+
+    .cta p {
+      margin: 12px 0 0;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .cta .btn {
+      background: white;
+      color: var(--primary);
+      border-color: white;
+    }
+
+    footer {
+      padding: 28px 0 46px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 880px) {
+      .hero-grid,
+      .education,
+      .skill-layout,
+      .cta {
+        grid-template-columns: 1fr;
+      }
+
+      .stats-grid,
+      .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .section-title {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .section-title p {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 46px;
+      }
+
+      .hero-card,
+      .profile-card,
+      .section-card,
+      .cta {
+        padding: 24px;
+      }
+
+      .stats-grid,
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-item {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark">QCR</span>
+        <span>秦超然</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#about">个人概览</a>
+        <a href="#projects">项目经历</a>
+        <a href="#skills">技能能力</a>
+        <a href="#contact">联系方式</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <div class="eyebrow">数据分析实习求职 · 智能医学与工程背景</div>
+          <h1>用数据分析连接医学问题与智能建模。</h1>
+          <div class="headline">秦超然 | 数据分析 / 机器学习 / 生物医学交叉项目实践</div>
+          <p class="intro">
+            我关注数据清洗、建模分析、可视化表达和模型部署，具备智能医学与工程专业背景。
+            目前求职方向为数据分析实习，希望在业务数据分析、医药数据建模、智能预测工具开发等场景中持续积累实战能力。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">查看项目成果</a>
+            <a class="btn btn-light" href="https://huggingface.co/spaces/TACKQIN/amp-predictor" target="_blank" rel="noopener">访问 AMP 预测项目</a>
+          </div>
+        </div>
+
+        <aside class="profile-card" id="contact">
+          <div>
+            <div class="avatar">QCR</div>
+            <h2>秦超然</h2>
+            <p>20 岁 · 男 · 意向城市：南京 · 求职类型：实习</p>
+          </div>
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="label">意向岗位</span>
+              <span class="value">数据分析实习生</span>
+            </div>
+            <div class="contact-item">
+              <span class="label">邮箱</span>
+              <a class="value" href="mailto:1611450861@qq.com">1611450861@qq.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="label">电话</span>
+              <a class="value" href="tel:17394776743">17394776743</a>
+            </div>
+            <div class="contact-item">
+              <span class="label">薪资</span>
+              <span class="value">面议</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat">
+          <strong>GPA 3.5</strong>
+          <span>专业排名前 30%，学业表现稳定</span>
+        </div>
+        <div class="stat">
+          <strong>2 年</strong>
+          <span>连续获得校级三等奖学金</span>
+        </div>
+        <div class="stat">
+          <strong>1 篇</strong>
+          <span>《生物化工》一作论文发表</span>
+        </div>
+        <div class="stat">
+          <strong>0.9878</strong>
+          <span>抗菌肽预测模型 AUROC</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-title">
+          <h2>个人概览</h2>
+          <p>把传统简历中的教育、科研、项目和工具能力，整理成更适合线上展示的主页结构。</p>
+        </div>
+        <div class="section-card education">
+          <div>
+            <div class="eyebrow">Education</div>
+            <h2 style="margin:0 0 10px;">智能医学与工程</h2>
+            <p class="text-muted">
+              具备生物医学、数据分析与机器学习交叉基础，能够理解医学问题中的数据特征、模型逻辑和应用场景。
+            </p>
+            <div class="pill-row">
+              <span class="pill">GPA 3.5/4.0</span>
+              <span class="pill">专业前 30%</span>
+              <span class="pill">校级三等奖学金</span>
+            </div>
+          </div>
+          <div>
+            <h3 style="margin-top:0;">学术与科研基础</h3>
+            <p class="text-muted">
+              以第一作者身份在《生物化工》发表论文 1 篇，另有 1 篇一作论文处于投稿阶段。
+              具备文献梳理、研究设计、实验分析和论文写作经验，能够将生物医学问题转化为清晰的数据分析或建模任务。
+            </p>
+            <h3>求职定位</h3>
+            <p class="text-muted">
+              目标岗位为数据分析实习生，重点匹配数据清洗、业务复盘、指标分析、可视化报表、机器学习建模和模型应用落地相关工作。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-title">
+          <h2>项目经历</h2>
+          <p>三个项目共同体现从数据处理、模型构建到网页部署的完整能力链条。</p>
+        </div>
+
+        <div class="section-card">
+          <div class="project-grid">
+            <article class="project">
+              <div class="project-number">01</div>
+              <h3>药物 ADMET 性质预测模型</h3>
+              <p>
+                围绕药物研发早期筛选场景，使用 stacking 集成框架融合 XGBoost、随机森林、SVM 等异质基模型，并通过次级逻辑回归模型输出最终预测结果。
+              </p>
+              <p>
+                <strong>个人职责：</strong>负责模型架构设计、数据清洗、基模型选型、集成逻辑开发、特征筛选与交叉验证。
+              </p>
+              <div class="project-footer">测试准确率 95% · 课程测评 95 分 · 专业前 3%</div>
+            </article>
+
+            <article class="project">
+              <div class="project-number">02</div>
+              <h3>非结构化文本知识图谱构建</h3>
+              <p>
+                基于 BERT 预训练模型完成实体识别与关系分类，使用 Neo4j 实现图谱存储，并对接 Flask 后端与 Vue 前端完成网页端可视化。
+              </p>
+              <p>
+                <strong>个人职责：</strong>承担方案设计与代码落地，覆盖文本抽取、关系建模、图谱存储、查询接口和前端展示。
+              </p>
+              <div class="project-footer">支持万级实体秒级查询 · 结课优秀 · 专业前 5%</div>
+            </article>
+
+            <article class="project">
+              <div class="project-number">03</div>
+              <h3>抗菌肽 AMP 智能预测系统</h3>
+              <p>
+                构建 CNN-MLP 融合模型，将肽序列编码特征与 20 维氨基酸组成特征进行联合建模，并基于验证集结果优化分类阈值。
+              </p>
+              <p>
+                <strong>个人职责：</strong>负责特征构建、模型训练、阈值优化、模型保存、Gradio 页面开发及 Hugging Face Spaces 部署。
+              </p>
+              <div class="project-footer">
+                AUROC 0.9878 · 已完成在线交互部署<br>
+                <a href="https://huggingface.co/spaces/TACKQIN/amp-predictor" target="_blank" rel="noopener">
+                  部署网址：https://huggingface.co/spaces/TACKQIN/amp-predictor
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-title">
+          <h2>技能能力</h2>
+          <p>围绕数据分析岗位，将能力拆成工具、建模、表达和协作四类，更便于招聘方快速判断匹配度。</p>
+        </div>
+        <div class="section-card skill-layout">
+          <div class="skill-box">
+            <h3>数据分析与办公工具</h3>
+            <div class="tag-list">
+              <span class="tag">Excel</span>
+              <span class="tag">VLOOKUP</span>
+              <span class="tag">数据透视表</span>
+              <span class="tag">PPT 汇报</span>
+              <span class="tag">可视化报表</span>
+              <span class="tag">标准化文档管理</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h3>编程与机器学习</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">R</span>
+              <span class="tag">scikit-learn</span>
+              <span class="tag">CNN</span>
+              <span class="tag">XGBoost</span>
+              <span class="tag">随机森林</span>
+              <span class="tag">SVM</span>
+              <span class="tag">Stacking</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h3>智能系统与部署</h3>
+            <div class="tag-list">
+              <span class="tag">Gradio</span>
+              <span class="tag">Hugging Face Spaces</span>
+              <span class="tag">Flask</span>
+              <span class="tag">Vue</span>
+              <span class="tag">Neo4j</span>
+              <span class="tag">BERT</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h3>工作方式</h3>
+            <div class="tag-list">
+              <span class="tag">逻辑严谨</span>
+              <span class="tag">细节敏感</span>
+              <span class="tag">跨团队沟通</span>
+              <span class="tag">快速学习</span>
+              <span class="tag">多任务并行</span>
+              <span class="tag">结果导向</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline">
+      <div class="container">
+        <div class="section-title">
+          <h2>成长路径</h2>
+          <p>突出“医学背景 + 数据能力 + 模型落地”的复合型发展方向。</p>
+        </div>
+        <div class="section-card timeline">
+          <div class="timeline-item">
+            <div class="timeline-time">2023-2025</div>
+            <div class="timeline-content">
+              <h3>稳定完成专业学习与奖学金积累</h3>
+              <p>连续两年获得校级三等奖学金，GPA 3.5/4.0，建立智能医学与工程相关专业基础。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-time">科研阶段</div>
+            <div class="timeline-content">
+              <h3>完成论文发表与投稿积累</h3>
+              <p>以第一作者身份在《生物化工》发表论文 1 篇，另有 1 篇一作论文处于投稿阶段，具备基础科研闭环经验。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-time">项目实践</div>
+            <div class="timeline-content">
+              <h3>完成从模型到网页应用的项目转化</h3>
+              <p>围绕 ADMET 预测、知识图谱、抗菌肽预测三个方向，形成数据处理、模型训练、结果评估和部署展示能力。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta">
+          <div>
+            <h2>正在寻找数据分析实习机会</h2>
+            <p>
+              希望加入重视数据质量、业务理解和模型应用落地的团队，在真实业务场景中持续提升数据分析与智能建模能力。
+              已部署项目：<a href="https://huggingface.co/spaces/TACKQIN/amp-predictor" target="_blank" rel="noopener" style="color:#ffffff;text-decoration:underline;font-weight:800;">https://huggingface.co/spaces/TACKQIN/amp-predictor</a>
+            </p>
+          </div>
+          <a class="btn" href="mailto:1611450861@qq.com">联系我</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 秦超然. Personal Resume Homepage.
+    </div>
+  </footer>
+</body>
+</html>
